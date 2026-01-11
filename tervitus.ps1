@@ -1,0 +1,1 @@
+Write_Output "Tere, Pätrik! See on sinu esimene PowerShelli skript."
